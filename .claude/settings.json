@@ -1,15 +1,4 @@
 {
-  "extraKnownMarketplaces": {
-    "lmk123": {
-      "source": {
-        "source": "git",
-        "url": "https://github.com/lmk123/cc-plugins.git"
-      }
-    }
-  },
-  "enabledPlugins": {
-    "context-keeper@lmk123": true
-  },
   "permissions": {
     "deny": [
       "Read(//**/.env)",
@@ -29,5 +18,16 @@
       "Read(//**/.secrets/**)",
       "Edit(//**/.secrets/**)"
     ]
+  },
+  "enabledPlugins": {
+    "lean-context@lmk123": true
+  },
+  "extraKnownMarketplaces": {
+    "lmk123": {
+      "source": {
+        "source": "git",
+        "url": "https://github.com/lmk123/cc-plugins.git"
+      }
+    }
   }
 }
