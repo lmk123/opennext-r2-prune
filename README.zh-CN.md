@@ -4,6 +4,8 @@
 
 清理 `@opennextjs/cloudflare` 留在 Cloudflare R2 上、已经用不到的旧 build 增量缓存。
 
+> 更优的做法：在 Worker 里用 R2 绑定的 `list()` 列出对象，然后逐个删除。
+
 ## 动机
 
 OpenNext 启用 R2 增量缓存后，每次上线都会用新的 build id 另存一份缓存，旧的却不会自动删除。这些缓存会不断占用 R2 的存储空间，最终变成账单。

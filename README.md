@@ -4,6 +4,8 @@ English | [简体中文](README.zh-CN.md)
 
 Prune the stale build incremental caches that `@opennextjs/cloudflare` leaves behind in Cloudflare R2.
 
+> A better approach: in a Worker, list the objects with the R2 binding's `list()` and delete them one by one.
+
 ## Motivation
 
 With the R2 incremental cache enabled, OpenNext stores a fresh copy of the cache under a new build id on every deploy, but never deletes the old ones. Those caches keep piling up in R2 storage and eventually show up on your bill.
